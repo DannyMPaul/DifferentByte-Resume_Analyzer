@@ -1,0 +1,2 @@
+The chatbot should take your own resume as the knowledge base and accurately respond to queries such as
+ "What frameworks are you familiar with?" and other similar questions derived from your resume content.
